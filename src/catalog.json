@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "catalogId": "https://sales.localhost/catalog/v1",
+  "protocolVersion": "1.0",
+  "$defs": {
+    "anyComponent": {
+      "oneOf": [
+        {"$ref": "#/components/Column"},
+        {"$ref": "#/components/SalesLineChart"}
+      ]
+    },
+    "anyFunction": {"not": {}}
+  },
+  "title": "超市销售走势",
+  "components": {
+    "Column": {
+      "type": "object",
+      "properties": {
+        "component": {
+          "const": "Column"
+        },
+        "children": {
+          "$ref": "https://a2ui.org/specification/v1_0/common_types.json#/$defs/ChildList"
+        }
+      },
+      "required": [
+        "component",
+        "children"
+      ]
+    },
+    "SalesLineChart": {
+      "type": "object",
+      "allOf": [
+        {
+          "type": "object",
+          "properties": {
+            "component": {
+              "const": "SalesLineChart"
+            },
+            "points": {
+              "$ref": "https://a2ui.org/specification/v1_0/common_types.json#/$defs/DynamicValue"
+            },
+            "range": {
+              "$ref": "https://a2ui.org/specification/v1_0/common_types.json#/$defs/DynamicString"
+            },
+            "totalFen": {
+              "$ref": "https://a2ui.org/specification/v1_0/common_types.json#/$defs/DynamicNumber"
+            },
+            "revision": {
+              "$ref": "https://a2ui.org/specification/v1_0/common_types.json#/$defs/DynamicNumber"
+            },
+            "action": {
+              "$ref": "https://a2ui.org/specification/v1_0/common_types.json#/$defs/Action"
+            }
+          },
+          "required": [
+            "component",
+            "points",
+            "range",
+            "totalFen",
+            "revision",
+            "action"
+          ]
+        },
+        {
+          "$ref": "https://a2ui.org/specification/v1_0/common_types.json#/$defs/ComponentCommon"
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  },
+  "functions": {}
+}

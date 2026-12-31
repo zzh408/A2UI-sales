@@ -1,0 +1,44 @@
+{
+  "browser": "msedge 159.0.4402.78",
+  "units": "ms",
+  "offline": [
+    {
+      "width": 400,
+      "height": 540,
+      "times": [
+        115.3,
+        46.6,
+        8.6
+      ]
+    },
+    {
+      "width": 480,
+      "height": 640,
+      "times": [
+        26.3,
+        9.4,
+        9.2
+      ]
+    }
+  ],
+  "localhost": [
+    {
+      "width": 400,
+      "height": 540,
+      "times": [
+        20.4,
+        8.1,
+        9.9
+      ]
+    },
+    {
+      "width": 480,
+      "height": 640,
+      "times": [
+        37,
+        11.1,
+        13.9
+      ]
+    }
+  ]
+}

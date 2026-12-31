@@ -1,0 +1,90 @@
+{
+  "A-text": {
+    "count": 6,
+    "ok": 5,
+    "within": 2,
+    "mean": 4540.7,
+    "median": 2025,
+    "maximum": 15100.4,
+    "modelMedian": 2009.6,
+    "asrMedian": null,
+    "kinds": {
+      "prepared": 2,
+      "reused": 4
+    },
+    "headersStatus": {
+      "200": 6
+    },
+    "preconnected": 1,
+    "timeoutsMs": [
+      45013.23
+    ],
+    "toNonblankBodyMedianMs": 1520.51
+  },
+  "A-voice": {
+    "count": 6,
+    "ok": 4,
+    "within": 0,
+    "mean": 12500.35,
+    "median": 7365.8,
+    "maximum": 32718.3,
+    "modelMedian": 6634.25,
+    "asrMedian": 719.9,
+    "kinds": {
+      "reused": 6
+    },
+    "headersStatus": {
+      "200": 6
+    },
+    "preconnected": 0,
+    "timeoutsMs": [
+      45013.27,
+      45001.37
+    ],
+    "toNonblankBodyMedianMs": 1354.3
+  },
+  "R-text": {
+    "count": 6,
+    "ok": 6,
+    "within": 3,
+    "mean": 3256.12,
+    "median": 2139.0,
+    "maximum": 9233.4,
+    "modelMedian": 2120.8,
+    "asrMedian": null,
+    "kinds": {
+      "prepared": 6
+    },
+    "headersStatus": {
+      "200": 6
+    },
+    "preconnected": 5,
+    "timeoutsMs": [],
+    "toNonblankBodyMedianMs": 1454.55
+  },
+  "R-voice": {
+    "count": 6,
+    "ok": 5,
+    "within": 0,
+    "mean": 3883.32,
+    "median": 3252.2,
+    "maximum": 6529.5,
+    "modelMedian": 2427.6,
+    "asrMedian": 765.5,
+    "kinds": {
+      "prepared": 6
+    },
+    "headersStatus": {
+      "200": 6
+    },
+    "preconnected": 6,
+    "timeoutsMs": [
+      45004.48
+    ],
+    "toNonblankBodyMedianMs": 1810.94
+  },
+  "samePromptABodyWaitMedianMs": {
+    "early": 166.91,
+    "late": 1405.35
+  }
+}

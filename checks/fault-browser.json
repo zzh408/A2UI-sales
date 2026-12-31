@@ -1,0 +1,52 @@
+[
+  {
+    "stage": "stall",
+    "status": 504,
+    "count": 2,
+    "ms": 5014.9,
+    "rev": 1,
+    "week": false,
+    "width": 400,
+    "height": 540
+  },
+  {
+    "stage": "recover",
+    "status": 200,
+    "count": 2,
+    "ms": 813.5,
+    "rev": 2,
+    "week": true,
+    "width": 400,
+    "height": 540
+  },
+  {
+    "stage": "wrong",
+    "status": 422,
+    "count": 1,
+    "ms": 0.5,
+    "rev": 2,
+    "week": true,
+    "width": 480,
+    "height": 640
+  },
+  {
+    "stage": "quota",
+    "status": 502,
+    "count": 1,
+    "ms": 0.4,
+    "rev": 2,
+    "week": true,
+    "width": 480,
+    "height": 640
+  },
+  {
+    "stage": "next",
+    "status": 200,
+    "count": 1,
+    "ms": 0.5,
+    "rev": 3,
+    "week": false,
+    "width": 400,
+    "height": 540
+  }
+]

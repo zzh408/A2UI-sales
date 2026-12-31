@@ -1,0 +1,28 @@
+{
+  "name": "sales-a2ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node server.mjs --workspace-config",
+    "test": "node --test tests/source.mjs tests/api.mjs tests/modelbest.mjs tests/template.mjs tests/reliability.mjs && node tests/browser.mjs && node tests/fault-browser.mjs"
+  },
+  "dependencies": {
+    "@a2ui/react": "0.15.0",
+    "@a2ui/web_core": "0.15.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "overrides": {
+    "@a2ui/web_core": "0.15.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "playwright": "1.62.1",
+    "ws": "8.23.4"
+  }
+}

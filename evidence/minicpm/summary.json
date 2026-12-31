@@ -1,0 +1,1399 @@
+{
+  "all": {
+    "A": {
+      "n": 18,
+      "correct": 18,
+      "within": 18,
+      "speechEndEstimateWithin": 18,
+      "ready": 0,
+      "connectStates": {
+        "cold": 18
+      },
+      "readyClickMedian": null,
+      "median": {
+        "lead": 3006.95,
+        "warmLead": null,
+        "connect": 2863.8,
+        "handshake": 2101.8,
+        "initWait": 612.2,
+        "clickReady": 3148.15,
+        "wait": 904.7,
+        "render": 7.75,
+        "release": 8.5,
+        "tailAck": 8.05,
+        "total": 922.2,
+        "bytes": 137071.0,
+        "posts": 25.0,
+        "polls": 3.0,
+        "offset": 111.0
+      },
+      "mean": 1020.6,
+      "maximum": 1836.6,
+      "gapMedian": 0.2,
+      "gapMax": 1.3,
+      "worstClick": 7899.3,
+      "afterToolMedian": 16.3,
+      "thinkCases": 3,
+      "earlyAndFinalTools": 6,
+      "errors": []
+    },
+    "warm": {
+      "n": 18,
+      "correct": 17,
+      "within": 16,
+      "speechEndEstimateWithin": 15,
+      "ready": 13,
+      "connectStates": {
+        "in-flight": 5,
+        "ready": 13
+      },
+      "readyClickMedian": 91.8,
+      "median": {
+        "lead": 3004.8,
+        "warmLead": 3003.6,
+        "connect": 2.7,
+        "handshake": 1761.7,
+        "initWait": 605.1,
+        "clickReady": 138.2,
+        "wait": 828.1,
+        "render": 6.6,
+        "release": 8.1,
+        "tailAck": 7.2,
+        "total": 841.7,
+        "bytes": 132930,
+        "posts": 28,
+        "polls": 3,
+        "offset": 110.9
+      },
+      "mean": 1108.49,
+      "maximum": 2530,
+      "gapMedian": 0.1,
+      "gapMax": 0.4,
+      "worstClick": 2625.9,
+      "afterToolMedian": 14.4,
+      "thinkCases": 3,
+      "earlyAndFinalTools": 5,
+      "errors": [
+        {
+          "trial": 1,
+          "scene": "correction",
+          "window": "last7",
+          "reason": "\u8d85\u8fc7 2 \u79d2",
+          "points": 7,
+          "displayedMs": 2530
+        },
+        {
+          "trial": 2,
+          "scene": "correction",
+          "window": "month",
+          "reason": "\u8303\u56f4\u9519\u8bef",
+          "points": 7,
+          "displayedMs": 737.1
+        }
+      ]
+    },
+    "combo": {
+      "n": 18,
+      "correct": 18,
+      "within": 18,
+      "speechEndEstimateWithin": 18,
+      "ready": 13,
+      "connectStates": {
+        "in-flight": 5,
+        "ready": 13
+      },
+      "readyClickMedian": 124.1,
+      "median": {
+        "lead": 3004.75,
+        "warmLead": 3003.15,
+        "connect": 5.0,
+        "handshake": 2021.95,
+        "initWait": 599.25,
+        "clickReady": 146.65,
+        "wait": 908.4,
+        "render": 7.4,
+        "release": 2.7,
+        "tailAck": 3.95,
+        "total": 915.15,
+        "bytes": 133420.5,
+        "posts": 3.0,
+        "polls": 0.0,
+        "offset": 111.35
+      },
+      "mean": 974.57,
+      "maximum": 1676.2,
+      "gapMedian": 0.1,
+      "gapMax": 0.6,
+      "worstClick": 1151.9,
+      "afterToolMedian": 10.5,
+      "thinkCases": 2,
+      "earlyAndFinalTools": 6,
+      "errors": []
+    },
+    "pairedVs": {
+      "A": {
+        "total": {
+          "comparable": 18,
+          "faster": 9,
+          "slower": 9,
+          "medianDiff": 9.75
+        },
+        "clickReady": {
+          "comparable": 18,
+          "faster": 18,
+          "slower": 0,
+          "medianDiff": -2787.2
+        },
+        "wait": {
+          "comparable": 18,
+          "faster": 8,
+          "slower": 9,
+          "medianDiff": 11.95
+        },
+        "release": {
+          "comparable": 18,
+          "faster": 18,
+          "slower": 0,
+          "medianDiff": -5.85
+        },
+        "tailAck": {
+          "comparable": 18,
+          "faster": 13,
+          "slower": 5,
+          "medianDiff": -3.5
+        },
+        "afterTool": {
+          "comparable": 18,
+          "faster": 17,
+          "slower": 1,
+          "medianDiff": -6.8
+        }
+      },
+      "warm": {
+        "total": {
+          "comparable": 17,
+          "faster": 8,
+          "slower": 9,
+          "medianDiff": 18.8
+        },
+        "clickReady": {
+          "comparable": 17,
+          "faster": 8,
+          "slower": 9,
+          "medianDiff": 4.2
+        },
+        "wait": {
+          "comparable": 17,
+          "faster": 8,
+          "slower": 9,
+          "medianDiff": 23.0
+        },
+        "release": {
+          "comparable": 17,
+          "faster": 16,
+          "slower": 1,
+          "medianDiff": -5.6
+        },
+        "tailAck": {
+          "comparable": 17,
+          "faster": 13,
+          "slower": 4,
+          "medianDiff": -2.7
+        },
+        "afterTool": {
+          "comparable": 17,
+          "faster": 15,
+          "slower": 2,
+          "medianDiff": -4.6
+        }
+      }
+    }
+  },
+  "single": {
+    "A": {
+      "n": 12,
+      "correct": 12,
+      "within": 12,
+      "speechEndEstimateWithin": 12,
+      "ready": 0,
+      "connectStates": {
+        "cold": 12
+      },
+      "readyClickMedian": null,
+      "median": {
+        "lead": 3007.6,
+        "warmLead": null,
+        "connect": 3069.15,
+        "handshake": 2156.65,
+        "initWait": 609.7,
+        "clickReady": 3261.35,
+        "wait": 821.9,
+        "render": 6.7,
+        "release": 8.3,
+        "tailAck": 8.2,
+        "total": 839.15,
+        "bytes": 119145.0,
+        "posts": 23.0,
+        "polls": 3.0,
+        "offset": 111.2
+      },
+      "mean": 882.88,
+      "maximum": 1448,
+      "gapMedian": 0.15,
+      "gapMax": 0.3,
+      "worstClick": 7899.3,
+      "afterToolMedian": 15.6,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "warm": {
+      "n": 12,
+      "correct": 12,
+      "within": 12,
+      "speechEndEstimateWithin": 12,
+      "ready": 7,
+      "connectStates": {
+        "in-flight": 5,
+        "ready": 7
+      },
+      "readyClickMedian": 90.1,
+      "median": {
+        "lead": 3004.9,
+        "warmLead": 3003.65,
+        "connect": 3.6,
+        "handshake": 2114.15,
+        "initWait": 622.05,
+        "clickReady": 139.25,
+        "wait": 823.6,
+        "render": 6.5,
+        "release": 8.2,
+        "tailAck": 7.1,
+        "total": 837.6,
+        "bytes": 115391.5,
+        "posts": 26.0,
+        "polls": 3.0,
+        "offset": 112.5
+      },
+      "mean": 943.29,
+      "maximum": 1746.3,
+      "gapMedian": 0.1,
+      "gapMax": 0.2,
+      "worstClick": 2625.9,
+      "afterToolMedian": 14.4,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "combo": {
+      "n": 12,
+      "correct": 12,
+      "within": 12,
+      "speechEndEstimateWithin": 12,
+      "ready": 7,
+      "connectStates": {
+        "in-flight": 5,
+        "ready": 7
+      },
+      "readyClickMedian": 94,
+      "median": {
+        "lead": 3004.4,
+        "warmLead": 3002.55,
+        "connect": 5.8,
+        "handshake": 1910.6,
+        "initWait": 621.5,
+        "clickReady": 151.6,
+        "wait": 908.4,
+        "render": 7.1,
+        "release": 2.25,
+        "tailAck": 4.0,
+        "total": 915.15,
+        "bytes": 114957.5,
+        "posts": 3.0,
+        "polls": 0.0,
+        "offset": 112.05
+      },
+      "mean": 927.3,
+      "maximum": 1387.6,
+      "gapMedian": 0.1,
+      "gapMax": 0.3,
+      "worstClick": 1151.9,
+      "afterToolMedian": 9.8,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "pairedVs": {
+      "A": {
+        "total": {
+          "comparable": 12,
+          "faster": 5,
+          "slower": 7,
+          "medianDiff": 41.15
+        },
+        "clickReady": {
+          "comparable": 12,
+          "faster": 12,
+          "slower": 0,
+          "medianDiff": -2993.15
+        },
+        "wait": {
+          "comparable": 12,
+          "faster": 4,
+          "slower": 7,
+          "medianDiff": 47.5
+        },
+        "release": {
+          "comparable": 12,
+          "faster": 12,
+          "slower": 0,
+          "medianDiff": -6.5
+        },
+        "tailAck": {
+          "comparable": 12,
+          "faster": 9,
+          "slower": 3,
+          "medianDiff": -3.5
+        },
+        "afterTool": {
+          "comparable": 12,
+          "faster": 12,
+          "slower": 0,
+          "medianDiff": -6.8
+        }
+      },
+      "warm": {
+        "total": {
+          "comparable": 12,
+          "faster": 6,
+          "slower": 6,
+          "medianDiff": 48.25
+        },
+        "clickReady": {
+          "comparable": 12,
+          "faster": 7,
+          "slower": 5,
+          "medianDiff": -38.75
+        },
+        "wait": {
+          "comparable": 12,
+          "faster": 6,
+          "slower": 6,
+          "medianDiff": 54.4
+        },
+        "release": {
+          "comparable": 12,
+          "faster": 12,
+          "slower": 0,
+          "medianDiff": -5.85
+        },
+        "tailAck": {
+          "comparable": 12,
+          "faster": 9,
+          "slower": 3,
+          "medianDiff": -2.15
+        },
+        "afterTool": {
+          "comparable": 12,
+          "faster": 12,
+          "slower": 0,
+          "medianDiff": -5.4
+        }
+      }
+    }
+  },
+  "correction": {
+    "A": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 0,
+      "connectStates": {
+        "cold": 6
+      },
+      "readyClickMedian": null,
+      "median": {
+        "lead": 3002.35,
+        "warmLead": null,
+        "connect": 2753.45,
+        "handshake": 2101.8,
+        "initWait": 619.9,
+        "clickReady": 2945.2,
+        "wait": 1310.6,
+        "render": 12.4,
+        "release": 10.15,
+        "tailAck": 7.9,
+        "total": 1334.2,
+        "bytes": 239479.0,
+        "posts": 49.5,
+        "polls": 5.5,
+        "offset": 110.6
+      },
+      "mean": 1296.03,
+      "maximum": 1836.6,
+      "gapMedian": 0.2,
+      "gapMax": 1.3,
+      "worstClick": 3520.7,
+      "afterToolMedian": 22.95,
+      "thinkCases": 3,
+      "earlyAndFinalTools": 6,
+      "errors": []
+    },
+    "warm": {
+      "n": 6,
+      "correct": 5,
+      "within": 4,
+      "speechEndEstimateWithin": 3,
+      "ready": 6,
+      "connectStates": {
+        "ready": 6
+      },
+      "readyClickMedian": 98.85,
+      "median": {
+        "lead": 3001.9,
+        "warmLead": 3000.4,
+        "connect": 1.7,
+        "handshake": 1677.9,
+        "initWait": 578.2,
+        "clickReady": 105.9,
+        "wait": 1596.9,
+        "render": 6.7,
+        "release": 7.6,
+        "tailAck": 8,
+        "total": 1613.9,
+        "bytes": 236751,
+        "posts": 53,
+        "polls": 6,
+        "offset": 110.4
+      },
+      "mean": 1504.98,
+      "maximum": 2530,
+      "gapMedian": 0.1,
+      "gapMax": 0.4,
+      "worstClick": 154.6,
+      "afterToolMedian": 15.5,
+      "thinkCases": 3,
+      "earlyAndFinalTools": 5,
+      "errors": [
+        {
+          "trial": 1,
+          "scene": "correction",
+          "window": "last7",
+          "reason": "\u8d85\u8fc7 2 \u79d2",
+          "points": 7,
+          "displayedMs": 2530
+        },
+        {
+          "trial": 2,
+          "scene": "correction",
+          "window": "month",
+          "reason": "\u8303\u56f4\u9519\u8bef",
+          "points": 7,
+          "displayedMs": 737.1
+        }
+      ]
+    },
+    "combo": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 6,
+      "connectStates": {
+        "ready": 6
+      },
+      "readyClickMedian": 127.25,
+      "median": {
+        "lead": 3007.2,
+        "warmLead": 3005.35,
+        "connect": 3.65,
+        "handshake": 2271.05,
+        "initWait": 594.3,
+        "clickReady": 127.25,
+        "wait": 890.75,
+        "render": 8.0,
+        "release": 4.1,
+        "tailAck": 3.5,
+        "total": 904.2,
+        "bytes": 234456.0,
+        "posts": 3.0,
+        "polls": 0.0,
+        "offset": 110.6
+      },
+      "mean": 1069.12,
+      "maximum": 1676.2,
+      "gapMedian": 0.15,
+      "gapMax": 0.6,
+      "worstClick": 372.2,
+      "afterToolMedian": 11.85,
+      "thinkCases": 2,
+      "earlyAndFinalTools": 6,
+      "errors": []
+    },
+    "pairedVs": {
+      "A": {
+        "total": {
+          "comparable": 6,
+          "faster": 4,
+          "slower": 2,
+          "medianDiff": -72.2
+        },
+        "clickReady": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -2711.3
+        },
+        "wait": {
+          "comparable": 6,
+          "faster": 4,
+          "slower": 2,
+          "medianDiff": -61.6
+        },
+        "release": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -5.0
+        },
+        "tailAck": {
+          "comparable": 6,
+          "faster": 4,
+          "slower": 2,
+          "medianDiff": -4.15
+        },
+        "afterTool": {
+          "comparable": 6,
+          "faster": 5,
+          "slower": 1,
+          "medianDiff": -8.45
+        }
+      },
+      "warm": {
+        "total": {
+          "comparable": 5,
+          "faster": 2,
+          "slower": 3,
+          "medianDiff": 18.8
+        },
+        "clickReady": {
+          "comparable": 5,
+          "faster": 1,
+          "slower": 4,
+          "medianDiff": 59.4
+        },
+        "wait": {
+          "comparable": 5,
+          "faster": 2,
+          "slower": 3,
+          "medianDiff": 23.0
+        },
+        "release": {
+          "comparable": 5,
+          "faster": 4,
+          "slower": 1,
+          "medianDiff": -3.4
+        },
+        "tailAck": {
+          "comparable": 5,
+          "faster": 4,
+          "slower": 1,
+          "medianDiff": -3.0
+        },
+        "afterTool": {
+          "comparable": 5,
+          "faster": 3,
+          "slower": 2,
+          "medianDiff": -4.2
+        }
+      }
+    }
+  },
+  "month": {
+    "A": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 0,
+      "connectStates": {
+        "cold": 6
+      },
+      "readyClickMedian": null,
+      "median": {
+        "lead": 3008.85,
+        "warmLead": null,
+        "connect": 2722.8,
+        "handshake": 1868.75,
+        "initWait": 595.75,
+        "clickReady": 2860.6,
+        "wait": 794.4,
+        "render": 6.7,
+        "release": 8.7,
+        "tailAck": 7.2,
+        "total": 811.45,
+        "bytes": 137071.0,
+        "posts": 25.0,
+        "polls": 3.0,
+        "offset": 110.3
+      },
+      "mean": 874.63,
+      "maximum": 1448,
+      "gapMedian": 0.25,
+      "gapMax": 0.3,
+      "worstClick": 3506.8,
+      "afterToolMedian": 15.6,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "warm": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 4,
+      "connectStates": {
+        "in-flight": 2,
+        "ready": 4
+      },
+      "readyClickMedian": 80.6,
+      "median": {
+        "lead": 3004.15,
+        "warmLead": 3003.0,
+        "connect": 3.05,
+        "handshake": 2008.55,
+        "initWait": 695.6,
+        "clickReady": 113.6,
+        "wait": 824.15,
+        "render": 6.2,
+        "release": 8.1,
+        "tailAck": 7.1,
+        "total": 839.05,
+        "bytes": 132976.0,
+        "posts": 28.0,
+        "polls": 3.0,
+        "offset": 110.5
+      },
+      "mean": 811.45,
+      "maximum": 1009.9,
+      "gapMedian": 0.1,
+      "gapMax": 0.2,
+      "worstClick": 1510.8,
+      "afterToolMedian": 14.4,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "combo": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 3,
+      "connectStates": {
+        "in-flight": 3,
+        "ready": 3
+      },
+      "readyClickMedian": 94,
+      "median": {
+        "lead": 3003.35,
+        "warmLead": 3001.65,
+        "connect": 67.25,
+        "handshake": 2069.05,
+        "initWait": 681.65,
+        "clickReady": 208.4,
+        "wait": 880.3,
+        "render": 5.35,
+        "release": 1.6,
+        "tailAck": 4.0,
+        "total": 886.85,
+        "bytes": 133420.5,
+        "posts": 3.0,
+        "polls": 0.0,
+        "offset": 111.2
+      },
+      "mean": 888.13,
+      "maximum": 1387.6,
+      "gapMedian": 0.1,
+      "gapMax": 0.3,
+      "worstClick": 454.2,
+      "afterToolMedian": 6.75,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "pairedVs": {
+      "A": {
+        "total": {
+          "comparable": 6,
+          "faster": 2,
+          "slower": 4,
+          "medianDiff": 109.2
+        },
+        "clickReady": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -2594.25
+        },
+        "wait": {
+          "comparable": 6,
+          "faster": 2,
+          "slower": 4,
+          "medianDiff": 118.65
+        },
+        "release": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -7.05
+        },
+        "tailAck": {
+          "comparable": 6,
+          "faster": 4,
+          "slower": 2,
+          "medianDiff": -3.65
+        },
+        "afterTool": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -7.85
+        }
+      },
+      "warm": {
+        "total": {
+          "comparable": 6,
+          "faster": 3,
+          "slower": 3,
+          "medianDiff": 48.25
+        },
+        "clickReady": {
+          "comparable": 6,
+          "faster": 2,
+          "slower": 4,
+          "medianDiff": 34.6
+        },
+        "wait": {
+          "comparable": 6,
+          "faster": 3,
+          "slower": 3,
+          "medianDiff": 54.4
+        },
+        "release": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -6.6
+        },
+        "tailAck": {
+          "comparable": 6,
+          "faster": 4,
+          "slower": 2,
+          "medianDiff": -1.65
+        },
+        "afterTool": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -6.95
+        }
+      }
+    }
+  },
+  "last7": {
+    "A": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 0,
+      "connectStates": {
+        "cold": 6
+      },
+      "readyClickMedian": null,
+      "median": {
+        "lead": 3007.6,
+        "warmLead": null,
+        "connect": 3099.4,
+        "handshake": 2433.6,
+        "initWait": 620.85,
+        "clickReady": 3261.35,
+        "wait": 824.0,
+        "render": 6.7,
+        "release": 8.0,
+        "tailAck": 8.8,
+        "total": 841.65,
+        "bytes": 101190.5,
+        "posts": 20.0,
+        "polls": 3.0,
+        "offset": 111.35
+      },
+      "mean": 891.13,
+      "maximum": 1084.3,
+      "gapMedian": 0.1,
+      "gapMax": 0.3,
+      "worstClick": 7899.3,
+      "afterToolMedian": 15.55,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "warm": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 3,
+      "connectStates": {
+        "in-flight": 3,
+        "ready": 3
+      },
+      "readyClickMedian": 103.1,
+      "median": {
+        "lead": 3005.5,
+        "warmLead": 3004.15,
+        "connect": 134.0,
+        "handshake": 2251.1,
+        "initWait": 613.75,
+        "clickReady": 243.0,
+        "wait": 817.25,
+        "render": 7.1,
+        "release": 8.3,
+        "tailAck": 7.15,
+        "total": 832.95,
+        "bytes": 100105.5,
+        "posts": 23.0,
+        "polls": 3.0,
+        "offset": 113.2
+      },
+      "mean": 1075.13,
+      "maximum": 1746.3,
+      "gapMedian": 0.2,
+      "gapMax": 0.2,
+      "worstClick": 2625.9,
+      "afterToolMedian": 14.6,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "combo": {
+      "n": 6,
+      "correct": 6,
+      "within": 6,
+      "speechEndEstimateWithin": 6,
+      "ready": 4,
+      "connectStates": {
+        "ready": 4,
+        "in-flight": 2
+      },
+      "readyClickMedian": 113.1,
+      "median": {
+        "lead": 3004.75,
+        "warmLead": 3003.15,
+        "connect": 5.65,
+        "handshake": 1793.75,
+        "initWait": 621.5,
+        "clickReady": 146.65,
+        "wait": 928.85,
+        "render": 7.9,
+        "release": 2.6,
+        "tailAck": 5.05,
+        "total": 938.15,
+        "bytes": 97255.0,
+        "posts": 3.0,
+        "polls": 0.0,
+        "offset": 112.75
+      },
+      "mean": 966.47,
+      "maximum": 1220,
+      "gapMedian": 0.15,
+      "gapMax": 0.2,
+      "worstClick": 1151.9,
+      "afterToolMedian": 10.75,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 0,
+      "errors": []
+    },
+    "pairedVs": {
+      "A": {
+        "total": {
+          "comparable": 6,
+          "faster": 3,
+          "slower": 3,
+          "medianDiff": 10.5
+        },
+        "clickReady": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -3145.9
+        },
+        "wait": {
+          "comparable": 6,
+          "faster": 2,
+          "slower": 3,
+          "medianDiff": 17.05
+        },
+        "release": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -5.55
+        },
+        "tailAck": {
+          "comparable": 6,
+          "faster": 5,
+          "slower": 1,
+          "medianDiff": -3.5
+        },
+        "afterTool": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -6.35
+        }
+      },
+      "warm": {
+        "total": {
+          "comparable": 6,
+          "faster": 3,
+          "slower": 3,
+          "medianDiff": 66.15
+        },
+        "clickReady": {
+          "comparable": 6,
+          "faster": 5,
+          "slower": 1,
+          "medianDiff": -95.45
+        },
+        "wait": {
+          "comparable": 6,
+          "faster": 3,
+          "slower": 3,
+          "medianDiff": 70.8
+        },
+        "release": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -5.65
+        },
+        "tailAck": {
+          "comparable": 6,
+          "faster": 5,
+          "slower": 1,
+          "medianDiff": -2.15
+        },
+        "afterTool": {
+          "comparable": 6,
+          "faster": 6,
+          "slower": 0,
+          "medianDiff": -4.05
+        }
+      }
+    }
+  },
+  "toMonth": {
+    "A": {
+      "n": 3,
+      "correct": 3,
+      "within": 3,
+      "speechEndEstimateWithin": 3,
+      "ready": 0,
+      "connectStates": {
+        "cold": 3
+      },
+      "readyClickMedian": null,
+      "median": {
+        "lead": 3007.7,
+        "warmLead": null,
+        "connect": 2755,
+        "handshake": 2102.7,
+        "initWait": 604.9,
+        "clickReady": 2824.6,
+        "wait": 973.2,
+        "render": 12.9,
+        "release": 10,
+        "tailAck": 5.5,
+        "total": 988.6,
+        "bytes": 237584,
+        "posts": 48,
+        "polls": 5,
+        "offset": 110.3
+      },
+      "mean": 883.67,
+      "maximum": 1029.3,
+      "gapMedian": 0.2,
+      "gapMax": 0.3,
+      "worstClick": 3454.8,
+      "afterToolMedian": 23.1,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 3,
+      "errors": []
+    },
+    "warm": {
+      "n": 3,
+      "correct": 2,
+      "within": 2,
+      "speechEndEstimateWithin": 2,
+      "ready": 3,
+      "connectStates": {
+        "ready": 3
+      },
+      "readyClickMedian": 91.8,
+      "median": {
+        "lead": 3012.6,
+        "warmLead": 3010.6,
+        "connect": 2.0,
+        "handshake": 1521.3,
+        "initWait": 573.6,
+        "clickReady": 101.65,
+        "wait": 680.55,
+        "render": 5.75,
+        "release": 7.85,
+        "tailAck": 8.3,
+        "total": 694.35,
+        "bytes": 232280.5,
+        "posts": 51.0,
+        "polls": 5.0,
+        "offset": 110.05
+      },
+      "mean": 694.35,
+      "maximum": 744.9,
+      "gapMedian": 0.2,
+      "gapMax": 0.3,
+      "worstClick": 138.6,
+      "afterToolMedian": 13.8,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 2,
+      "errors": [
+        {
+          "trial": 2,
+          "scene": "correction",
+          "window": "month",
+          "reason": "\u8303\u56f4\u9519\u8bef",
+          "points": 7,
+          "displayedMs": 737.1
+        }
+      ]
+    },
+    "combo": {
+      "n": 3,
+      "correct": 3,
+      "within": 3,
+      "speechEndEstimateWithin": 3,
+      "ready": 3,
+      "connectStates": {
+        "ready": 3
+      },
+      "readyClickMedian": 95.6,
+      "median": {
+        "lead": 3007,
+        "warmLead": 3005.7,
+        "connect": 3.8,
+        "handshake": 2423,
+        "initWait": 601.5,
+        "clickReady": 95.6,
+        "wait": 857,
+        "render": 8.1,
+        "release": 4.1,
+        "tailAck": 4.1,
+        "total": 869.3,
+        "bytes": 234113,
+        "posts": 3,
+        "polls": 0,
+        "offset": 110.5
+      },
+      "mean": 857.37,
+      "maximum": 939.1,
+      "gapMedian": 0.3,
+      "gapMax": 0.6,
+      "worstClick": 124.1,
+      "afterToolMedian": 12.3,
+      "thinkCases": 0,
+      "earlyAndFinalTools": 3,
+      "errors": []
+    },
+    "pairedVs": {
+      "A": {
+        "total": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -90.2
+        },
+        "clickReady": {
+          "comparable": 3,
+          "faster": 3,
+          "slower": 0,
+          "medianDiff": -2729.0
+        },
+        "wait": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -75.1
+        },
+        "release": {
+          "comparable": 3,
+          "faster": 3,
+          "slower": 0,
+          "medianDiff": -5.6
+        },
+        "tailAck": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -2.6
+        },
+        "afterTool": {
+          "comparable": 3,
+          "faster": 3,
+          "slower": 0,
+          "medianDiff": -10.8
+        }
+      },
+      "warm": {
+        "total": {
+          "comparable": 2,
+          "faster": 0,
+          "slower": 2,
+          "medianDiff": 122.15
+        },
+        "clickReady": {
+          "comparable": 2,
+          "faster": 1,
+          "slower": 1,
+          "medianDiff": 8.2
+        },
+        "wait": {
+          "comparable": 2,
+          "faster": 0,
+          "slower": 2,
+          "medianDiff": 124.15
+        },
+        "release": {
+          "comparable": 2,
+          "faster": 2,
+          "slower": 0,
+          "medianDiff": -4.25
+        },
+        "tailAck": {
+          "comparable": 2,
+          "faster": 2,
+          "slower": 0,
+          "medianDiff": -4.05
+        },
+        "afterTool": {
+          "comparable": 2,
+          "faster": 1,
+          "slower": 1,
+          "medianDiff": -2.0
+        }
+      }
+    }
+  },
+  "toLast7": {
+    "A": {
+      "n": 3,
+      "correct": 3,
+      "within": 3,
+      "speechEndEstimateWithin": 3,
+      "ready": 0,
+      "connectStates": {
+        "cold": 3
+      },
+      "readyClickMedian": null,
+      "median": {
+        "lead": 3000.4,
+        "warmLead": null,
+        "connect": 2751.9,
+        "handshake": 2100.9,
+        "initWait": 628.6,
+        "clickReady": 3065.8,
+        "wait": 1622.9,
+        "render": 11.9,
+        "release": 10.7,
+        "tailAck": 8.1,
+        "total": 1649.5,
+        "bytes": 241600,
+        "posts": 50,
+        "polls": 6,
+        "offset": 110.9
+      },
+      "mean": 1708.4,
+      "maximum": 1836.6,
+      "gapMedian": 0.2,
+      "gapMax": 1.3,
+      "worstClick": 3520.7,
+      "afterToolMedian": 22.8,
+      "thinkCases": 3,
+      "earlyAndFinalTools": 3,
+      "errors": []
+    },
+    "warm": {
+      "n": 3,
+      "correct": 3,
+      "within": 2,
+      "speechEndEstimateWithin": 1,
+      "ready": 3,
+      "connectStates": {
+        "ready": 3
+      },
+      "readyClickMedian": 105.9,
+      "median": {
+        "lead": 3000.2,
+        "warmLead": 2998.8,
+        "connect": 1.7,
+        "handshake": 2289.1,
+        "initWait": 587.3,
+        "clickReady": 105.9,
+        "wait": 1972.5,
+        "render": 8.9,
+        "release": 7.6,
+        "tailAck": 7.8,
+        "total": 1992.3,
+        "bytes": 237795,
+        "posts": 54,
+        "polls": 6,
+        "offset": 110.9
+      },
+      "mean": 2045.4,
+      "maximum": 2530,
+      "gapMedian": 0.1,
+      "gapMax": 0.4,
+      "worstClick": 154.6,
+      "afterToolMedian": 17.0,
+      "thinkCases": 3,
+      "earlyAndFinalTools": 3,
+      "errors": [
+        {
+          "trial": 1,
+          "scene": "correction",
+          "window": "last7",
+          "reason": "\u8d85\u8fc7 2 \u79d2",
+          "points": 7,
+          "displayedMs": 2530
+        }
+      ]
+    },
+    "combo": {
+      "n": 3,
+      "correct": 3,
+      "within": 3,
+      "speechEndEstimateWithin": 3,
+      "ready": 3,
+      "connectStates": {
+        "ready": 3
+      },
+      "readyClickMedian": 303,
+      "median": {
+        "lead": 3007.4,
+        "warmLead": 3005.1,
+        "connect": 3.6,
+        "handshake": 2125.8,
+        "initWait": 588.1,
+        "clickReady": 303,
+        "wait": 1573.5,
+        "render": 7.5,
+        "release": 4.1,
+        "tailAck": 2.5,
+        "total": 1584.9,
+        "bytes": 236548,
+        "posts": 3,
+        "polls": 0,
+        "offset": 110.7
+      },
+      "mean": 1280.87,
+      "maximum": 1676.2,
+      "gapMedian": 0.1,
+      "gapMax": 0.2,
+      "worstClick": 372.2,
+      "afterToolMedian": 11.4,
+      "thinkCases": 2,
+      "earlyAndFinalTools": 3,
+      "errors": []
+    },
+    "pairedVs": {
+      "A": {
+        "total": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -54.2
+        },
+        "clickReady": {
+          "comparable": 3,
+          "faster": 3,
+          "slower": 0,
+          "medianDiff": -2693.6
+        },
+        "wait": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -48.1
+        },
+        "release": {
+          "comparable": 3,
+          "faster": 3,
+          "slower": 0,
+          "medianDiff": -2.8
+        },
+        "tailAck": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -5.7
+        },
+        "afterTool": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -6.1
+        }
+      },
+      "warm": {
+        "total": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -407.4
+        },
+        "clickReady": {
+          "comparable": 3,
+          "faster": 0,
+          "slower": 3,
+          "medianDiff": 148.4
+        },
+        "wait": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -399.0
+        },
+        "release": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -3.4
+        },
+        "tailAck": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -2.7
+        },
+        "afterTool": {
+          "comparable": 3,
+          "faster": 2,
+          "slower": 1,
+          "medianDiff": -4.2
+        }
+      }
+    }
+  }
+}

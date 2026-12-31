@@ -1,0 +1,1350 @@
+{
+  "compare01": {
+    "mode": "live",
+    "count": 32,
+    "start": "2026-12-30 00:45:43",
+    "lastStart": "2026-12-30 00:46:56",
+    "groups": {
+      "A-text": {
+        "n": 8,
+        "correct": 8,
+        "within": 8,
+        "med": {
+          "total": 750.1,
+          "asr": null,
+          "model": 738.5,
+          "render": 6.65,
+          "clickReady": null,
+          "wait": null,
+          "offset": null
+        },
+        "max": 1335.9,
+        "min": 673,
+        "p95": 1335.9,
+        "mean": 827.02,
+        "hedged": 0,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 757.1,
+              "asr": null,
+              "model": 743.05,
+              "render": 6.75,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 1335.9,
+            "min": 709.9,
+            "p95": 1335.9,
+            "mean": 890.0,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 750.1,
+              "asr": null,
+              "model": 738.5,
+              "render": 6.05,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 883,
+            "min": 673,
+            "p95": 883,
+            "mean": 764.05,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "A-voice": {
+        "n": 8,
+        "correct": 8,
+        "within": 7,
+        "med": {
+          "total": 1611.95,
+          "asr": 805.4,
+          "model": 734.8,
+          "render": 6.1,
+          "clickReady": null,
+          "wait": null,
+          "offset": 113.95
+        },
+        "max": 2048,
+        "min": 1431.2,
+        "p95": 2048,
+        "mean": 1647.51,
+        "hedged": 0,
+        "backupWins": 0,
+        "slowOrFailed": [
+          {
+            "trial": 1,
+            "range": "last7",
+            "ms": 2048,
+            "event": "verified"
+          }
+        ],
+        "split": {
+          "month": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 1608.8,
+              "asr": 853.45,
+              "model": 675.5,
+              "render": 9.0,
+              "clickReady": null,
+              "wait": null,
+              "offset": 113.95
+            },
+            "max": 1652.1,
+            "min": 1431.2,
+            "p95": 1652.1,
+            "mean": 1575.22,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 4,
+            "correct": 4,
+            "within": 3,
+            "med": {
+              "total": 1611.95,
+              "asr": 805.4,
+              "model": 789.4,
+              "render": 4.95,
+              "clickReady": null,
+              "wait": null,
+              "offset": 113.15
+            },
+            "max": 2048,
+            "min": 1607.3,
+            "p95": 2048,
+            "mean": 1719.8,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": [
+              {
+                "trial": 1,
+                "range": "last7",
+                "ms": 2048,
+                "event": "verified"
+              }
+            ]
+          }
+        }
+      },
+      "R-text": {
+        "n": 8,
+        "correct": 8,
+        "within": 8,
+        "med": {
+          "total": 696.95,
+          "asr": null,
+          "model": 685.95,
+          "render": 6.1,
+          "clickReady": null,
+          "wait": null,
+          "offset": null
+        },
+        "max": 853.7,
+        "min": 597.7,
+        "p95": 853.7,
+        "mean": 708.6,
+        "hedged": 1,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 759.4,
+              "asr": null,
+              "model": 749.55,
+              "render": 6.45,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 853.7,
+            "min": 631.6,
+            "p95": 853.7,
+            "mean": 751.02,
+            "hedged": 1,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 682.05,
+              "asr": null,
+              "model": 672.2,
+              "render": 6.1,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 702.9,
+            "min": 597.7,
+            "p95": 702.9,
+            "mean": 666.17,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "R-voice": {
+        "n": 8,
+        "correct": 8,
+        "within": 8,
+        "med": {
+          "total": 1477.85,
+          "asr": 754.8,
+          "model": 714.1,
+          "render": 5.85,
+          "clickReady": null,
+          "wait": null,
+          "offset": 118.2
+        },
+        "max": 1916.2,
+        "min": 1430.7,
+        "p95": 1916.2,
+        "mean": 1584.05,
+        "hedged": 8,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 1535.05,
+              "asr": 825.7,
+              "model": 708.75,
+              "render": 5.65,
+              "clickReady": null,
+              "wait": null,
+              "offset": 120.3
+            },
+            "max": 1916.2,
+            "min": 1430.7,
+            "p95": 1916.2,
+            "mean": 1604.25,
+            "hedged": 4,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 1477.85,
+              "asr": 745.1,
+              "model": 717.7,
+              "render": 5.95,
+              "clickReady": null,
+              "wait": null,
+              "offset": 115.75
+            },
+            "max": 1867.2,
+            "min": 1432.5,
+            "p95": 1867.2,
+            "mean": 1563.85,
+            "hedged": 4,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      }
+    },
+    "paired": {
+      "text": {
+        "second": "R",
+        "bothCorrect": 8,
+        "faster": 6,
+        "medianDeltaMs": -64.8
+      },
+      "voice": {
+        "second": "R",
+        "bothCorrect": 8,
+        "faster": 6,
+        "medianDeltaMs": -160.55
+      }
+    }
+  },
+  "compare02": {
+    "mode": "live",
+    "count": 48,
+    "start": "2026-12-30 00:47:51",
+    "lastStart": "2026-12-30 00:49:38",
+    "groups": {
+      "A-text": {
+        "n": 12,
+        "correct": 12,
+        "within": 12,
+        "med": {
+          "total": 692.75,
+          "asr": null,
+          "model": 678.2,
+          "render": 5.8,
+          "clickReady": null,
+          "wait": null,
+          "offset": null
+        },
+        "max": 1487.1,
+        "min": 586,
+        "p95": 1487.1,
+        "mean": 852.12,
+        "hedged": 0,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 772.7,
+              "asr": null,
+              "model": 762.65,
+              "render": 5.6,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 1440.1,
+            "min": 586,
+            "p95": 1440.1,
+            "mean": 900.9,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 674.35,
+              "asr": null,
+              "model": 665.05,
+              "render": 7.0,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 1487.1,
+            "min": 628.4,
+            "p95": 1487.1,
+            "mean": 803.33,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "A-voice": {
+        "n": 12,
+        "correct": 12,
+        "within": 12,
+        "med": {
+          "total": 1496.1,
+          "asr": 765.4,
+          "model": 709.5,
+          "render": 7.1,
+          "clickReady": null,
+          "wait": null,
+          "offset": 113.95
+        },
+        "max": 1830.2,
+        "min": 1357.8,
+        "p95": 1830.2,
+        "mean": 1507.15,
+        "hedged": 0,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 1447.6,
+              "asr": 729.75,
+              "model": 654.5,
+              "render": 8.05,
+              "clickReady": null,
+              "wait": null,
+              "offset": 117.35
+            },
+            "max": 1584.9,
+            "min": 1357.8,
+            "p95": 1584.9,
+            "mean": 1453.08,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 1515.5,
+              "asr": 777.7,
+              "model": 717.2,
+              "render": 6.6,
+              "clickReady": null,
+              "wait": null,
+              "offset": 113.1
+            },
+            "max": 1830.2,
+            "min": 1459.8,
+            "p95": 1830.2,
+            "mean": 1561.22,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "R-text": {
+        "n": 12,
+        "correct": 12,
+        "within": 12,
+        "med": {
+          "total": 694.9,
+          "asr": null,
+          "model": 682.45,
+          "render": 7.05,
+          "clickReady": null,
+          "wait": null,
+          "offset": null
+        },
+        "max": 892.6,
+        "min": 588.8,
+        "p95": 892.6,
+        "mean": 721.06,
+        "hedged": 0,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 714.35,
+              "asr": null,
+              "model": 703.1,
+              "render": 7.4,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 892.6,
+            "min": 588.8,
+            "p95": 892.6,
+            "mean": 727.12,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 668.4,
+              "asr": null,
+              "model": 656.35,
+              "render": 6.65,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 869.1,
+            "min": 622.6,
+            "p95": 869.1,
+            "mean": 715.0,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "R-voice": {
+        "n": 12,
+        "correct": 12,
+        "within": 12,
+        "med": {
+          "total": 1465.9,
+          "asr": 708.5,
+          "model": 680.9,
+          "render": 6.7,
+          "clickReady": null,
+          "wait": null,
+          "offset": 116.9
+        },
+        "max": 1701,
+        "min": 1373.1,
+        "p95": 1701,
+        "mean": 1492.11,
+        "hedged": 1,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 1522.65,
+              "asr": 752.3,
+              "model": 692.55,
+              "render": 5.45,
+              "clickReady": null,
+              "wait": null,
+              "offset": 117.3
+            },
+            "max": 1701,
+            "min": 1384.1,
+            "p95": 1701,
+            "mean": 1528.0,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 6,
+            "correct": 6,
+            "within": 6,
+            "med": {
+              "total": 1432.0,
+              "asr": 703.25,
+              "model": 680.9,
+              "render": 7.15,
+              "clickReady": null,
+              "wait": null,
+              "offset": 116.5
+            },
+            "max": 1649.9,
+            "min": 1373.1,
+            "p95": 1649.9,
+            "mean": 1456.22,
+            "hedged": 1,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      }
+    },
+    "paired": {
+      "text": {
+        "second": "R",
+        "bothCorrect": 12,
+        "faster": 7,
+        "medianDeltaMs": -14.1
+      },
+      "voice": {
+        "second": "R",
+        "bothCorrect": 12,
+        "faster": 8,
+        "medianDeltaMs": -49.9
+      }
+    }
+  },
+  "early01": {
+    "mode": "live",
+    "count": 16,
+    "start": "2026-12-30 00:53:22",
+    "lastStart": "2026-12-30 00:54:15",
+    "groups": {
+      "R-voice": {
+        "n": 8,
+        "correct": 8,
+        "within": 8,
+        "med": {
+          "total": 1404.4,
+          "asr": 722.3,
+          "model": 663.2,
+          "render": 6.55,
+          "clickReady": null,
+          "wait": null,
+          "offset": 116.0
+        },
+        "max": 1854.5,
+        "min": 1278.6,
+        "p95": 1854.5,
+        "mean": 1455.24,
+        "hedged": 0,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 1404.25,
+              "asr": 735.9,
+              "model": 643.95,
+              "render": 5.9,
+              "clickReady": null,
+              "wait": null,
+              "offset": 114.85
+            },
+            "max": 1596.4,
+            "min": 1295.1,
+            "p95": 1596.4,
+            "mean": 1425.0,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 1404.4,
+              "asr": 706.75,
+              "model": 666.25,
+              "render": 7.05,
+              "clickReady": null,
+              "wait": null,
+              "offset": 119.45
+            },
+            "max": 1854.5,
+            "min": 1278.6,
+            "p95": 1854.5,
+            "mean": 1485.47,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "E-voice": {
+        "n": 8,
+        "correct": 8,
+        "within": 8,
+        "med": {
+          "total": 1375.95,
+          "asr": 712.95,
+          "model": 643.15,
+          "render": 11.0,
+          "clickReady": null,
+          "wait": null,
+          "offset": 118.5
+        },
+        "max": 1617.2,
+        "min": 1328.9,
+        "p95": 1617.2,
+        "mean": 1411.9,
+        "hedged": 8,
+        "backupWins": 1,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 1375.95,
+              "asr": 715.95,
+              "model": 627.95,
+              "render": 13.2,
+              "clickReady": null,
+              "wait": null,
+              "offset": 120.4
+            },
+            "max": 1617.2,
+            "min": 1342.9,
+            "p95": 1617.2,
+            "mean": 1428.0,
+            "hedged": 4,
+            "backupWins": 1,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 4,
+            "correct": 4,
+            "within": 4,
+            "med": {
+              "total": 1405.2,
+              "asr": 708.15,
+              "model": 659.9,
+              "render": 10.65,
+              "clickReady": null,
+              "wait": null,
+              "offset": 117.5
+            },
+            "max": 1443.9,
+            "min": 1328.9,
+            "p95": 1443.9,
+            "mean": 1395.8,
+            "hedged": 4,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      }
+    },
+    "paired": {
+      "voice": {
+        "second": "E",
+        "bothCorrect": 8,
+        "faster": 3,
+        "medianDeltaMs": 18.2
+      }
+    }
+  },
+  "rescue01": {
+    "mode": "stall-primary",
+    "count": 4,
+    "start": "2026-12-30 00:52:03",
+    "lastStart": "2026-12-30 00:52:11",
+    "groups": {
+      "R-text": {
+        "n": 2,
+        "correct": 2,
+        "within": 2,
+        "med": {
+          "total": 1448.0,
+          "asr": null,
+          "model": 1439.35,
+          "render": 4.45,
+          "clickReady": null,
+          "wait": null,
+          "offset": null
+        },
+        "max": 1457.9,
+        "min": 1438.1,
+        "p95": 1457.9,
+        "mean": 1448.0,
+        "hedged": 2,
+        "backupWins": 2,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 1,
+            "correct": 1,
+            "within": 1,
+            "med": {
+              "total": 1438.1,
+              "asr": null,
+              "model": 1429.5,
+              "render": 3.9,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 1438.1,
+            "min": 1438.1,
+            "p95": 1438.1,
+            "mean": 1438.1,
+            "hedged": 1,
+            "backupWins": 1,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 1,
+            "correct": 1,
+            "within": 1,
+            "med": {
+              "total": 1457.9,
+              "asr": null,
+              "model": 1449.2,
+              "render": 5,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 1457.9,
+            "min": 1457.9,
+            "p95": 1457.9,
+            "mean": 1457.9,
+            "hedged": 1,
+            "backupWins": 1,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "R-voice": {
+        "n": 2,
+        "correct": 2,
+        "within": 0,
+        "med": {
+          "total": 2438.45,
+          "asr": 700.0,
+          "model": 1719.4,
+          "render": 4.65,
+          "clickReady": null,
+          "wait": null,
+          "offset": 114.85
+        },
+        "max": 2486,
+        "min": 2390.9,
+        "p95": 2486,
+        "mean": 2438.45,
+        "hedged": 2,
+        "backupWins": 2,
+        "slowOrFailed": [
+          {
+            "trial": 1,
+            "range": "month",
+            "ms": 2390.9,
+            "event": "verified"
+          },
+          {
+            "trial": 1,
+            "range": "last7",
+            "ms": 2486,
+            "event": "verified"
+          }
+        ],
+        "split": {
+          "month": {
+            "n": 1,
+            "correct": 1,
+            "within": 0,
+            "med": {
+              "total": 2390.9,
+              "asr": 666.6,
+              "model": 1703.5,
+              "render": 3.4,
+              "clickReady": null,
+              "wait": null,
+              "offset": 117.7
+            },
+            "max": 2390.9,
+            "min": 2390.9,
+            "p95": 2390.9,
+            "mean": 2390.9,
+            "hedged": 1,
+            "backupWins": 1,
+            "slowOrFailed": [
+              {
+                "trial": 1,
+                "range": "month",
+                "ms": 2390.9,
+                "event": "verified"
+              }
+            ]
+          },
+          "last7": {
+            "n": 1,
+            "correct": 1,
+            "within": 0,
+            "med": {
+              "total": 2486,
+              "asr": 733.4,
+              "model": 1735.3,
+              "render": 5.9,
+              "clickReady": null,
+              "wait": null,
+              "offset": 112
+            },
+            "max": 2486,
+            "min": 2486,
+            "p95": 2486,
+            "mean": 2486,
+            "hedged": 1,
+            "backupWins": 1,
+            "slowOrFailed": [
+              {
+                "trial": 1,
+                "range": "last7",
+                "ms": 2486,
+                "event": "verified"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "paired": {}
+  },
+  "rescue02": {
+    "mode": "stall-primary",
+    "count": 2,
+    "start": "2026-12-30 00:53:12",
+    "lastStart": "2026-12-30 00:53:17",
+    "groups": {
+      "E-voice": {
+        "n": 2,
+        "correct": 2,
+        "within": 2,
+        "med": {
+          "total": 1671.1,
+          "asr": 752.5,
+          "model": 894.05,
+          "render": 7.6,
+          "clickReady": null,
+          "wait": null,
+          "offset": 115.35
+        },
+        "max": 1683.4,
+        "min": 1658.8,
+        "p95": 1683.4,
+        "mean": 1671.1,
+        "hedged": 2,
+        "backupWins": 2,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 1,
+            "correct": 1,
+            "within": 1,
+            "med": {
+              "total": 1683.4,
+              "asr": 724.3,
+              "model": 928.3,
+              "render": 7.5,
+              "clickReady": null,
+              "wait": null,
+              "offset": 116.4
+            },
+            "max": 1683.4,
+            "min": 1683.4,
+            "p95": 1683.4,
+            "mean": 1683.4,
+            "hedged": 1,
+            "backupWins": 1,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 1,
+            "correct": 1,
+            "within": 1,
+            "med": {
+              "total": 1658.8,
+              "asr": 780.7,
+              "model": 859.8,
+              "render": 7.7,
+              "clickReady": null,
+              "wait": null,
+              "offset": 114.3
+            },
+            "max": 1658.8,
+            "min": 1658.8,
+            "p95": 1658.8,
+            "mean": 1658.8,
+            "hedged": 1,
+            "backupWins": 1,
+            "slowOrFailed": []
+          }
+        }
+      }
+    },
+    "paired": {}
+  },
+  "final01": {
+    "mode": "live",
+    "count": 8,
+    "start": "2026-12-30 00:57:22",
+    "lastStart": "2026-12-30 00:57:40",
+    "groups": {
+      "R-text": {
+        "n": 4,
+        "correct": 4,
+        "within": 4,
+        "med": {
+          "total": 648.15,
+          "asr": null,
+          "model": 636.75,
+          "render": 7.5,
+          "clickReady": null,
+          "wait": null,
+          "offset": null
+        },
+        "max": 1447.8,
+        "min": 621.1,
+        "p95": 1447.8,
+        "mean": 841.3,
+        "hedged": 1,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 2,
+            "correct": 2,
+            "within": 2,
+            "med": {
+              "total": 1034.45,
+              "asr": null,
+              "model": 1019.3,
+              "render": 8.1,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 1447.8,
+            "min": 621.1,
+            "p95": 1447.8,
+            "mean": 1034.45,
+            "hedged": 1,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 2,
+            "correct": 2,
+            "within": 2,
+            "med": {
+              "total": 648.15,
+              "asr": null,
+              "model": 636.75,
+              "render": 6.5,
+              "clickReady": null,
+              "wait": null,
+              "offset": null
+            },
+            "max": 654.3,
+            "min": 642,
+            "p95": 654.3,
+            "mean": 648.15,
+            "hedged": 0,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      },
+      "R-voice": {
+        "n": 4,
+        "correct": 4,
+        "within": 4,
+        "med": {
+          "total": 1804.05,
+          "asr": 883.9,
+          "model": 897.3,
+          "render": 10.1,
+          "clickReady": null,
+          "wait": null,
+          "offset": 117.8
+        },
+        "max": 1885,
+        "min": 1509.4,
+        "p95": 1885,
+        "mean": 1750.62,
+        "hedged": 2,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 2,
+            "correct": 2,
+            "within": 2,
+            "med": {
+              "total": 1697.2,
+              "asr": 837.9,
+              "model": 831.1,
+              "render": 10.1,
+              "clickReady": null,
+              "wait": null,
+              "offset": 117.8
+            },
+            "max": 1885,
+            "min": 1509.4,
+            "p95": 1885,
+            "mean": 1697.2,
+            "hedged": 1,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 2,
+            "correct": 2,
+            "within": 2,
+            "med": {
+              "total": 1804.05,
+              "asr": 883.9,
+              "model": 897.3,
+              "render": 8.7,
+              "clickReady": null,
+              "wait": null,
+              "offset": 117.65
+            },
+            "max": 1869.4,
+            "min": 1738.7,
+            "p95": 1869.4,
+            "mean": 1804.05,
+            "hedged": 1,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      }
+    },
+    "paired": {}
+  },
+  "final02": {
+    "mode": "live",
+    "count": 2,
+    "start": "2026-12-30 00:57:42",
+    "lastStart": "2026-12-30 00:57:46",
+    "groups": {
+      "E-voice": {
+        "n": 2,
+        "correct": 2,
+        "within": 2,
+        "med": {
+          "total": 1393.9,
+          "asr": 735.8,
+          "model": 636.2,
+          "render": 8.1,
+          "clickReady": null,
+          "wait": null,
+          "offset": 117.15
+        },
+        "max": 1403.5,
+        "min": 1384.3,
+        "p95": 1403.5,
+        "mean": 1393.9,
+        "hedged": 2,
+        "backupWins": 0,
+        "slowOrFailed": [],
+        "split": {
+          "month": {
+            "n": 1,
+            "correct": 1,
+            "within": 1,
+            "med": {
+              "total": 1403.5,
+              "asr": 715.2,
+              "model": 667.2,
+              "render": 7.8,
+              "clickReady": null,
+              "wait": null,
+              "offset": 118.2
+            },
+            "max": 1403.5,
+            "min": 1403.5,
+            "p95": 1403.5,
+            "mean": 1403.5,
+            "hedged": 1,
+            "backupWins": 0,
+            "slowOrFailed": []
+          },
+          "last7": {
+            "n": 1,
+            "correct": 1,
+            "within": 1,
+            "med": {
+              "total": 1384.3,
+              "asr": 756.4,
+              "model": 605.2,
+              "render": 8.4,
+              "clickReady": null,
+              "wait": null,
+              "offset": 116.1
+            },
+            "max": 1384.3,
+            "min": 1384.3,
+            "p95": 1384.3,
+            "mean": 1384.3,
+            "hedged": 1,
+            "backupWins": 0,
+            "slowOrFailed": []
+          }
+        }
+      }
+    },
+    "paired": {}
+  },
+  "defaultAcrossRuns": {
+    "R-text": {
+      "n": 16,
+      "correct": 16,
+      "within": 16,
+      "med": {
+        "total": 689.0,
+        "asr": null,
+        "model": 675.95,
+        "render": 7.3,
+        "clickReady": null,
+        "wait": null,
+        "offset": null
+      },
+      "max": 1447.8,
+      "min": 588.8,
+      "p95": 1447.8,
+      "mean": 751.12,
+      "hedged": 1,
+      "backupWins": 0,
+      "slowOrFailed": [],
+      "split": {
+        "month": {
+          "n": 8,
+          "correct": 8,
+          "within": 8,
+          "med": {
+            "total": 714.35,
+            "asr": null,
+            "model": 703.1,
+            "render": 7.4,
+            "clickReady": null,
+            "wait": null,
+            "offset": null
+          },
+          "max": 1447.8,
+          "min": 588.8,
+          "p95": 1447.8,
+          "mean": 803.95,
+          "hedged": 1,
+          "backupWins": 0,
+          "slowOrFailed": []
+        },
+        "last7": {
+          "n": 8,
+          "correct": 8,
+          "within": 8,
+          "med": {
+            "total": 653.0,
+            "asr": null,
+            "model": 641.4,
+            "render": 6.65,
+            "clickReady": null,
+            "wait": null,
+            "offset": null
+          },
+          "max": 869.1,
+          "min": 622.6,
+          "p95": 869.1,
+          "mean": 698.29,
+          "hedged": 0,
+          "backupWins": 0,
+          "slowOrFailed": []
+        }
+      }
+    },
+    "R-voice": {
+      "n": 24,
+      "correct": 24,
+      "within": 24,
+      "med": {
+        "total": 1478.8,
+        "asr": 743.2,
+        "model": 693.75,
+        "render": 6.65,
+        "clickReady": null,
+        "wait": null,
+        "offset": 117.0
+      },
+      "max": 1885,
+      "min": 1278.6,
+      "p95": 1869.4,
+      "mean": 1522.9,
+      "hedged": 3,
+      "backupWins": 0,
+      "slowOrFailed": [],
+      "split": {
+        "month": {
+          "n": 12,
+          "correct": 12,
+          "within": 12,
+          "med": {
+            "total": 1499.65,
+            "asr": 762.1,
+            "model": 694.35,
+            "render": 6.5,
+            "clickReady": null,
+            "wait": null,
+            "offset": 116.95
+          },
+          "max": 1885,
+          "min": 1295.1,
+          "p95": 1885,
+          "mean": 1521.87,
+          "hedged": 1,
+          "backupWins": 0,
+          "slowOrFailed": []
+        },
+        "last7": {
+          "n": 12,
+          "correct": 12,
+          "within": 12,
+          "med": {
+            "total": 1434.35,
+            "asr": 708.5,
+            "model": 689.1,
+            "render": 7.15,
+            "clickReady": null,
+            "wait": null,
+            "offset": 117.0
+          },
+          "max": 1869.4,
+          "min": 1278.6,
+          "p95": 1869.4,
+          "mean": 1523.94,
+          "hedged": 2,
+          "backupWins": 0,
+          "slowOrFailed": []
+        }
+      },
+      "estimatedFromLastAudioWithin": 23,
+      "estimatedFromLastAudioMax": 2002.8
+    }
+  },
+  "quality01": {
+    "correct": 12,
+    "count": 12,
+    "refused": 6,
+    "extra": 1
+  },
+  "fused01": {
+    "n": 4,
+    "correct": 4,
+    "within": 4,
+    "med": {
+      "total": 849.55,
+      "asr": null,
+      "model": null,
+      "render": 6.95,
+      "clickReady": 510.9,
+      "wait": 839.7,
+      "offset": 110.0
+    },
+    "max": 1795.1,
+    "min": 619.2,
+    "p95": 1795.1,
+    "mean": 1028.35,
+    "hedged": 0,
+    "backupWins": 0,
+    "slowOrFailed": []
+  },
+  "offlineReplay": {
+    "n": 6,
+    "median": 17.85,
+    "max": 115.3
+  },
+  "localhostReplay": {
+    "n": 6,
+    "median": 12.5,
+    "max": 37
+  }
+}

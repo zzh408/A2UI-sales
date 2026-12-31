@@ -1,0 +1,17 @@
+{
+  "id": "sales.daily.v1",
+  "semantic_types": { "date": "Date", "fen": "Quantity" },
+  "chart_spec": { "chartType": "Line Chart", "encodings": { "x": "date", "y": "fen" } },
+  "measure": { "field": "sales_fen", "aggregate": "sum", "groupBy": "date", "unit": "CNY-fen" },
+  "intent": {
+    "metric": "超市每日销售额走势",
+    "defaultSlot": "1",
+    "exclude": ["库存", "利润", "成本", "客流", "天气", "股价", "采购", "进货", "退款", "订单数", "销量", "毛利", "同比", "环比"]
+  },
+  "slots": {
+    "1": { "range": "month", "days": null, "tool": "month", "label": "本月或默认" },
+    "7": { "range": "last7", "days": 7, "tool": "week", "label": "最近七天或近一周" }
+  },
+  "component": "SalesLineChart",
+  "bindings": { "points": "/points", "range": "/range", "totalFen": "/totalFen", "revision": "/revision" }
+}

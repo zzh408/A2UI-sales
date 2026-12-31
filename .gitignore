@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.official-labs/
+.workflow-v35/
+node_modules/
+output/
+*.zip
+*.log
+*.tmp
+.tools-cache/
